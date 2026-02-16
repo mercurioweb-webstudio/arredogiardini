@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecting…</title>
+  <script>
+    // mantiene path, query e hash (es: /x?y=1#z)
+    const target = "https://shop.arredogiardini.it" + location.pathname + location.search + location.hash;
+    location.replace(target);
+  </script>
+</head>
+<body>
+  <p>Reindirizzamento… Se non avviene, clicca: <a id="l" href="#">vai allo shop</a></p>
+  <script>
+    document.getElementById("l").href =
+      "https://shop.arredogiardini.it" + location.pathname + location.search + location.hash;
+  </script>
+</body>
+</html>
